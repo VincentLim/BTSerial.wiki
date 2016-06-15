@@ -1,4 +1,5 @@
 Welcome to the BTSerial wiki!
 
-Doc :
-http://www.linotux.ch/arduino/HC-0305_serial_module_AT_commamd_set_201104_revised.pdf
+Doc :   
+http://www.linotux.ch/arduino/HC-0305_serial_module_AT_commamd_set_201104_revised.pdf    
+http://www.robotshop.com/media/files/pdf/rb-ite-12-bluetooth_hc05.pdf
