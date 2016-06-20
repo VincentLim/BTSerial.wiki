@@ -30,4 +30,6 @@ AT+PSWD=_Param_
 AT+PSWD?  
 AT+UART=_Param_,_Param2_,_Param3_   
 AT+UART?  
+AT+CMODE=_Param_     
+AT+CMODE?   
 
