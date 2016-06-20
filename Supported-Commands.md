@@ -20,9 +20,9 @@ AT+ROLE?
 # Todo
 AT+RESET  
 AT+ORGL  
-AT+NAME=_<Param> _ 
-AT+RNAME?_<Param1>_  
-AT+CLASS=_<Param>_  
+AT+NAME=_Param_ 
+AT+RNAME?_Param_  
+AT+CLASS=_Param_  
 AT+CLASS?  
-AT+IAC=_<Param>_  
+AT+IAC=_Param_  
 AT+IAC?  
