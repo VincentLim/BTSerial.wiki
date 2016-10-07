@@ -12,7 +12,7 @@ TODO :
 https://learn.adafruit.com/memories-of-an-arduino/measuring-free-memory  
 https://www.arduino.cc/en/Reference/PROGMEM  
 
-Links (unread for the moment, may be relevant, or not) :
+Links (unread for the moment, may be relevant, or not) :   
 http://www.techbitar.com/modify-the-hc-05-bluetooth-module-defaults-using-at-commands.html
 https://mathsp.tuxfamily.org/spip.php?article275
 http://www.instructables.com/id/Cheap-2-Way-Bluetooth-Connection-Between-Arduino-a/
